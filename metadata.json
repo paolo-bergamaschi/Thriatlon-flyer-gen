@@ -1,0 +1,5 @@
+{
+  "name": "Triathlon Flyer Gen",
+  "description": "Generate festive Christmas training flyers with Gemini 3 Pro. Supports custom logos and high-resolution output.",
+  "requestFramePermissions": []
+}
